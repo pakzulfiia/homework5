@@ -1,0 +1,13 @@
+-- database: ./list_of_students.db
+
+-- SELECT * FROM "table-name";
+
+
+INSERT INTO students (name, age)
+VALUES('Vasya', 26);
+
+UPDATE students SET age = 22
+WHERE id = 2;
+
+DELETE FROM students 
+WHERE id = 4;

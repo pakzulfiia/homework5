@@ -1,0 +1,1 @@
+path_db = 'db/list_of_students.db'
